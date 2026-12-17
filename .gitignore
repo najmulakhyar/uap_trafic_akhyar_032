@@ -1,0 +1,6 @@
+gtsrb_data/
+*.zip
+models/*.h5
+venv/
+__pycache__/
+*.pyc

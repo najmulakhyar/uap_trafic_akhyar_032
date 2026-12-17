@@ -1,0 +1,49 @@
+                                                    precision    recall  f1-score   support
+
+                              Speed limit (20km/h)       1.00      0.86      0.93        44
+                              Speed limit (30km/h)       0.89      0.98      0.93       448
+      No passing for vehicles over 3.5 metric tons       0.99      0.95      0.97       390
+             Right-of-way at the next intersection       0.84      0.96      0.90       297
+                                     Priority road       0.99      0.99      0.99       396
+                                             Yield       1.00      0.99      0.99       441
+                                              Stop       1.00      0.97      0.99       173
+                                       No vehicles       1.00      0.99      0.99       146
+          Vehicles over 3.5 metric tons prohibited       0.96      0.99      0.98        82
+                                          No entry       0.99      1.00      0.99       206
+                                   General caution       0.90      0.97      0.94       248
+                       Dangerous curve to the left       0.87      0.98      0.92        46
+                              Speed limit (50km/h)       0.95      0.93      0.94       429
+                      Dangerous curve to the right       0.94      0.91      0.92        67
+                                      Double curve       0.89      0.83      0.86        75
+                                        Bumpy road       0.92      0.89      0.90        89
+                                     Slippery road       0.99      0.79      0.88        98
+                         Road narrows on the right       0.96      0.87      0.91        52
+                                         Road work       0.89      0.94      0.91       298
+                                   Traffic signals       0.93      0.93      0.93       123
+                                       Pedestrians       0.81      0.87      0.84        62
+                                 Children crossing       0.99      0.80      0.88       115
+                                 Bicycles crossing       0.98      0.90      0.94        49
+                              Speed limit (60km/h)       0.93      0.87      0.90       261
+                                Beware of ice/snow       1.00      0.85      0.92       109
+                             Wild animals crossing       0.95      0.94      0.94       171
+               End of all speed and passing limits       1.00      0.93      0.96        58
+                                  Turn right ahead       0.96      0.95      0.96       128
+                                   Turn left ahead       1.00      0.95      0.98        88
+                                        Ahead only       0.93      0.99      0.96       248
+                              Go straight or right       0.97      0.96      0.97        74
+                               Go straight or left       0.96      0.91      0.93        47
+                                        Keep right       0.98      0.99      0.99       439
+                                         Keep left       1.00      1.00      1.00        56
+                              Speed limit (70km/h)       0.93      0.92      0.92       350
+                              Roundabout mandatory       0.99      0.95      0.97        77
+                                 End of no passing       0.86      1.00      0.92        49
+End of no passing by vehicles over 3.5 metric tons       1.00      0.95      0.98        43
+                              Speed limit (80km/h)       0.86      0.98      0.92       327
+                       End of speed limit (80km/h)       0.98      0.99      0.98        87
+                             Speed limit (100km/h)       0.96      0.93      0.94       275
+                             Speed limit (120km/h)       0.98      0.85      0.91       275
+                                        No passing       0.97      0.97      0.97       305
+
+                                          accuracy                           0.95      7841
+                                         macro avg       0.95      0.93      0.94      7841
+                                      weighted avg       0.95      0.95      0.95      7841

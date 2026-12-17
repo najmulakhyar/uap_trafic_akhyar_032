@@ -1,0 +1,16 @@
+[
+  {
+    "Model":"MobileNetV2",
+    "Accuracy":0.9452875909,
+    "Precision":0.9478087092,
+    "Recall":0.9452875909,
+    "F1-Score":0.9452658996
+  },
+  {
+    "Model":"ResNet50",
+    "Accuracy":0.9770437444,
+    "Precision":0.9779218147,
+    "Recall":0.9770437444,
+    "F1-Score":0.9770728011
+  }
+]
