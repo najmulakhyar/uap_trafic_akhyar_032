@@ -20,8 +20,8 @@ Pengenalan rambu lalu lintas secara otomatis merupakan salah satu komponen penti
 
 ### 1. Clone Repositori
 ```bash
-git clone https://github.com/najmulakhyar/uap_traffic_sign.git
-cd uap_traffic_sign
+git clone https://github.com/najmulakhyar/uap_trafic_akhyar_032.git
+cd uap
 ```
 
 ### 2. Buat & Aktifkan Virtual Environment (Opsional namun Disarankan)
@@ -112,5 +112,5 @@ Model dilatih menggunakan foto asli rambu lalu lintas Jerman di dunia nyata (GTS
 
 ## e. Tautan Demo Langsung
 
-* **Live Web App (Streamlit Community Cloud):** `[Masukkan URL Streamlit Cloud kamu di sini setelah deploy]`
-* **Repositori GitHub:** `[Masukkan URL repositori GitHub kamu di sini]`
+* **Live Web App (Streamlit Community Cloud):** `https://traffic-sign-akhyar.streamlit.app`
+* **Repositori GitHub:** `https://github.com/najmulakhyar/uap_trafic_akhyar_032.git`
